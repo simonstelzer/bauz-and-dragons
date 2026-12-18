@@ -1,0 +1,651 @@
+{
+ "app": "bauz-and-dragons",
+ "type": "character",
+ "schema": 2,
+ "exportedAt": "2026-12-16T20:50:05.264Z",
+ "character": {
+  "id": "ch-b59nii4p3g",
+  "createdAt": 1797454205260,
+  "updatedAt": 1797454205260,
+  "c": {
+   "name": "Kaerin Wolfsflamme „Zanussi“",
+   "species": "Tiefling",
+   "cls": "Barbarian",
+   "subclass": "Path of the Wild Heart",
+   "level": 3,
+   "ruleset": "2024",
+   "xp": null,
+   "background": "Soldier",
+   "alignment": "Neutral",
+   "player": "Katrin",
+   "ancestry": "",
+   "baseSpeed": 30,
+   "abil": {
+    "str": {
+     "score": 8,
+     "mod": null
+    },
+    "dex": {
+     "score": 14,
+     "mod": null
+    },
+    "con": {
+     "score": 14,
+     "mod": null
+    },
+    "int": {
+     "score": 11,
+     "mod": null
+    },
+    "wis": {
+     "score": 9,
+     "mod": null
+    },
+    "cha": {
+     "score": 12,
+     "mod": null
+    }
+   },
+   "skills": {
+    "acrobatics": {
+     "p": 0
+    },
+    "animal": {
+     "p": 1
+    },
+    "arcana": {
+     "p": 0
+    },
+    "athletics": {
+     "p": 1
+    },
+    "deception": {
+     "p": 0
+    },
+    "history": {
+     "p": 0
+    },
+    "insight": {
+     "p": 0
+    },
+    "intimidation": {
+     "p": 1
+    },
+    "investigation": {
+     "p": 0
+    },
+    "medicine": {
+     "p": 0
+    },
+    "nature": {
+     "p": 0
+    },
+    "perception": {
+     "p": 1
+    },
+    "performance": {
+     "p": 0
+    },
+    "persuasion": {
+     "p": 0
+    },
+    "religion": {
+     "p": 0
+    },
+    "sleight": {
+     "p": 0
+    },
+    "stealth": {
+     "p": 0
+    },
+    "survival": {
+     "p": 1
+    }
+   },
+   "saveProf": {
+    "str": true,
+    "dex": false,
+    "con": true,
+    "int": false,
+    "wis": false,
+    "cha": false
+   },
+   "confirmed": {},
+   "ov": {},
+   "hp": {
+    "max": 32,
+    "cur": 23,
+    "temp": 0
+   },
+   "hdUsed": 0,
+   "hdDie": 12,
+   "death": {
+    "s": 0,
+    "f": 0
+   },
+   "insp": false,
+   "exhaustion": 0,
+   "conditions": [],
+   "langs": [
+    {
+     "id": "l-b4kkw08p3g",
+     "n": "Common",
+     "src": "Simon"
+    },
+    {
+     "id": "l-izbp529p3g",
+     "n": "Infernal",
+     "src": "Simon"
+    },
+    {
+     "id": "l-rab1vicp3g",
+     "n": "Dwarvish",
+     "src": "Simon"
+    }
+   ],
+   "tools": [],
+   "profs": "Light Armor · Medium Armor · Shields · Simple Weapons · Martial Weapons",
+   "resist": [],
+   "immun": [],
+   "expertise": [],
+   "mastery": [
+    "",
+    ""
+   ],
+   "flavor": {
+    "traits": "herzlich, mutig",
+    "ideals": "Wahrheit & Freiheit",
+    "bonds": "Soldatenmarke",
+    "flaws": "",
+    "age": "",
+    "height": "",
+    "weight": "",
+    "eyes": "",
+    "skin": "",
+    "hair": "",
+    "appearance": "",
+    "allies": ""
+   },
+   "settings": {
+    "ttFocus": false,
+    "tracking": true
+   }
+  },
+  "portrait": "",
+  "used": {},
+  "slotsUsed": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0
+  },
+  "spells": [
+   {
+    "name": "Thaumaturgy",
+    "level": 0,
+    "school": "Transmutation",
+    "time": "Action",
+    "range": "30 ft",
+    "comp": "V",
+    "duration": "Up to 1 minute",
+    "conc": false,
+    "ritual": false,
+    "mode": "none",
+    "dice": "",
+    "dtype": "",
+    "upcast": "",
+    "desc": "Kleine Wunder: Stimme dröhnt, Flammen flackern, Boden bebt leicht, Türen schlagen, Augen verändern sich.",
+    "id": "sp-7vbuwlyp3h",
+    "src": "species",
+    "prepared": true,
+    "official": "summary"
+   }
+  ],
+  "items": [
+   {
+    "qty": 1,
+    "weight": 7,
+    "equipped": true,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-greataxe",
+    "name": "Greataxe",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Greataxe",
+     "dmg": "1d12",
+     "dtype": "Slashing",
+     "props": [
+      "Heavy",
+      "Two-Handed"
+     ],
+     "mastery": "Cleave",
+     "ranged": false,
+     "range": "",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 1,
+    "weight": 3,
+    "equipped": true,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-spear",
+    "name": "Spear",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Spear",
+     "dmg": "1d6",
+     "dtype": "Piercing",
+     "props": [
+      "Thrown (20/60)",
+      "Versatile (1d8)"
+     ],
+     "mastery": "Sap",
+     "ranged": false,
+     "range": "20/60 ft",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 1,
+    "weight": 2,
+    "equipped": true,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-handaxe",
+    "name": "Handaxe",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Handaxe",
+     "dmg": "1d6",
+     "dtype": "Slashing",
+     "props": [
+      "Light",
+      "Thrown (20/60)"
+     ],
+     "mastery": "Vex",
+     "ranged": false,
+     "range": "20/60 ft",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 1,
+    "weight": 4,
+    "equipped": false,
+    "desc": "Als Battleaxe eingetragen (beidhändig geführt 1d10 durch Versatile). Falls eine Greataxe gemeint ist, bitte anpassen.",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-battleaxe",
+    "name": "Zweihändige Streitaxt",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Battleaxe",
+     "dmg": "1d8",
+     "dtype": "Slashing",
+     "props": [
+      "Versatile (1d10)"
+     ],
+     "mastery": "Topple",
+     "ranged": false,
+     "range": "1d10 ft",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 1,
+    "weight": 6,
+    "equipped": false,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-greatsword",
+    "name": "Zweihandschwert (Greatsword)",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Greatsword",
+     "dmg": "2d6",
+     "dtype": "Slashing",
+     "props": [
+      "Heavy",
+      "Two-Handed"
+     ],
+     "mastery": "Graze",
+     "ranged": false,
+     "range": "",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 5,
+    "weight": 4,
+    "equipped": false,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-mace",
+    "name": "Mace",
+    "type": "weapon",
+    "weapon": {
+     "kind": "Mace",
+     "dmg": "1d6",
+     "dtype": "Bludgeoning",
+     "props": [],
+     "mastery": "Sap",
+     "ranged": false,
+     "range": "",
+     "proficient": true,
+     "ability": "auto"
+    }
+   },
+   {
+    "qty": 1,
+    "weight": 45,
+    "equipped": false,
+    "desc": "Disadvantage auf Stealth · Medium Armor. Equipped: AC 14 + Dex (max 2) statt Unarmored Defense.",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-scale",
+    "name": "Scale Mail",
+    "type": "armor",
+    "armor": {
+     "kind": "medium",
+     "base": 14
+    }
+   },
+   {
+    "qty": 2,
+    "weight": 20,
+    "equipped": false,
+    "desc": "Kettenhemd. Notiz: 1 beschädigt.",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-chainshirt",
+    "name": "Chain Shirt",
+    "type": "armor",
+    "armor": {
+     "kind": "medium",
+     "base": 13
+    }
+   },
+   {
+    "qty": 1,
+    "weight": null,
+    "equipped": false,
+    "desc": "Inhalt laut Regeln 2024: Backpack, Bedroll, 2 Flasks of Oil, 10 Days of Rations, Rope, Tinderbox, 10 Torches, Waterskin.",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-explorer",
+    "name": "Explorer's Pack",
+    "type": "gear"
+   },
+   {
+    "qty": 1,
+    "weight": null,
+    "equipped": false,
+    "desc": "Heiltrank: heilt 2d4 + 2 HP. Trinken oder verabreichen als Bonus Action.",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-potion",
+    "name": "Potion of Healing",
+    "type": "potion"
+   },
+   {
+    "qty": 1,
+    "weight": null,
+    "equipped": false,
+    "desc": "Eigenschaften noch nicht bekannt.",
+    "attune": {
+     "req": "unknown",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-ring",
+    "name": "Magischer Ring",
+    "type": "magic",
+    "unconfirmed": true
+   },
+   {
+    "qty": 1,
+    "weight": null,
+    "equipped": false,
+    "desc": "",
+    "attune": {
+     "req": "no",
+     "on": false
+    },
+    "charges": {
+     "max": null,
+     "used": 0,
+     "recharge": "long"
+    },
+    "grants": {
+     "spells": [],
+     "acBonus": 0,
+     "resist": [],
+     "saveBonus": 0
+    },
+    "homebrew": false,
+    "id": "ka-salt",
+    "name": "Eimer voller Salz",
+    "type": "gear"
+   }
+  ],
+  "feats": [
+   {
+    "id": "hb-mal72z8p3h",
+    "desc": "Einmal pro Turn bei einem Weapon Hit: Damage Dice zweimal würfeln und das bessere Ergebnis nehmen. Standard-Feat des Soldier-Backgrounds 2024 – bitte bestätigen.",
+    "origin": "Soldier Background (Origin Feat)",
+    "cat": "feat",
+    "tag": "dm",
+    "econ": "passive",
+    "dice": "",
+    "dtype": "",
+    "heal": false,
+    "save": "",
+    "dcMode": "spell",
+    "dc": null,
+    "atkMode": "none",
+    "atk": null,
+    "range": "",
+    "maxMode": "none",
+    "maxUses": null,
+    "recharge": "long",
+    "prereq": "",
+    "minLevel": null,
+    "acBonus": null,
+    "active": true,
+    "name": "Savage Attacker"
+   }
+  ],
+  "money": {
+   "cp": null,
+   "sp": null,
+   "ep": null,
+   "gp": null,
+   "pp": null
+  },
+  "turn": {
+   "action": false,
+   "bonus": false,
+   "reaction": false,
+   "move": false,
+   "sneak": false,
+   "steady": false,
+   "round": 1
+  },
+  "conc": null,
+  "rolls": [],
+  "j": {
+   "sessions": [],
+   "quests": [],
+   "npcs": [],
+   "locations": [],
+   "dungeons": [],
+   "loot": [],
+   "backstory": "",
+   "notes": ""
+  }
+ }
+}
